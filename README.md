@@ -16,7 +16,3 @@ A minimalist dental-clinic landing page designed around a calm, premium, and tru
 - **Conversion-focused contact section** — address, phone, opening hours, and map links make the next step easy to find.
 - **Consistent section flow** — the page moves from introduction and results to expertise, services, answers, and contact details.
 - **Responsive-friendly content structure** — sections and content groups are organized to adapt to different screen sizes.
-
-## Live preview
-
-[Open Verbena Dental →](https://ghorbani01.github.io/dental/)
